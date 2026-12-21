@@ -1,0 +1,121 @@
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern,geometry,graphicx,booktabs,tabularx,array,xcolor,hyperref}
+\geometry{margin=2.2cm}
+\definecolor{azul}{HTML}{17365D}
+\definecolor{gris}{HTML}{555555}
+\hypersetup{colorlinks=true,linkcolor=azul,urlcolor=azul}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\newcommand{\instruccion}[1]{{\small\color{gris}\textit{#1}}}
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{1.4cm}
+{\Large\bfseries Instrumentación para Visión\par}
+{\large Máster Universitario en Visión Artificial\par}
+\vspace{2cm}
+{\color{azul}\rule{\linewidth}{1.2pt}\par}
+\vspace{0.7cm}
+{\huge\bfseries [Nombre comercial de la solución]\par}
+\vspace{0.5cm}
+{\Large Propuesta comercial basada en un ejercicio de programación\par}
+\vspace{0.7cm}
+{\color{azul}\rule{\linewidth}{1.2pt}\par}
+\vfill
+\begin{tabularx}{\linewidth}{>{\bfseries}p{6.5cm}X}
+Empresa proponente: & [Nombre ficticio]\\
+Cliente destinatario: & [Empresa, organización o perfil de cliente]\\
+Integrantes: & [Nombres y apellidos]\\
+Ejer. programación relacionado: & [Título exacto del ejercicio asignado]\\
+Sensor: & [FLIR C8 / Intel RealSense F200]\\
+\end{tabularx}
+\vfill
+\end{titlepage}
+
+\section{Resumen de la oferta}
+\instruccion{Se evalúa junto con el apartado de problema del cliente (criterio 2: 1,0 punto).}
+
+\instruccion{Extensión orientativa: media página. Debe entenderse la oferta leyendo únicamente este apartado.}
+
+\textbf{Cliente y contexto:} [¿Quién contrataría la solución y en qué entorno se utilizaría?]
+
+\textbf{Necesidad que se quiere resolver:} [Describir el problema concreto del cliente.]
+
+\textbf{Solución ofrecida:} [Explicar qué producto o sistema se propone y qué resultado proporciona.]
+
+\textbf{Beneficio principal:} [Indicar qué tarea mejora, automatiza, mide o facilita.]
+
+\section{Problema del cliente y caso de uso}
+\instruccion{Criterio 2: Cliente y necesidad concreta (1,0 punto).}
+
+\instruccion{Extensión orientativa: media página. Concretar quién tiene el problema, dónde aparece y qué hace actualmente para resolverlo.}
+
+\textbf{Situación actual:} [Describir el proceso actual y sus limitaciones.]
+
+\textbf{Caso de uso:} [Describir una situación realista, quién utiliza el sistema, cuándo y con qué objetivo.]
+
+\textbf{Requisitos del cliente:} [Indicar entre 2 y 4 requisitos verificables. Ejemplos: rango de distancias, tipo/tamaño de objetos, tiempo de respuesta, niveles que debe distinguir.]
+
+\section{Solución técnica propuesta}
+\instruccion{Criterios 1, 3 y 4: correspondencia con el ejercicio (1,5 puntos), descripción funcional (1,5 puntos) y sensor/viabilidad técnica (1,0 punto).}
+
+\instruccion{Extensión orientativa: una página. La solución debe estar relacionada con el ejercicio de programación.}
+
+\textbf{Sensor y adquisición:} [Indicar FLIR C8 o Intel RealSense F200. Explicar qué datos se capturan y por qué son adecuados.]
+
+\textbf{Funcionamiento:} [Describir el flujo: captura, preprocesamiento, análisis, decisión/medida y resultado entregado al usuario.]
+
+\textbf{Funciones del sistema:}
+\begin{itemize}
+\item {Función 1}
+\item {Función 2}
+\item {Función 3}
+\end{itemize}
+
+\textbf{Esquema:} incluir un diagrama propio con el sensor, el procesamiento y la salida del sistema.
+\begin{center}
+\fbox{\parbox[c][3.0cm][c]{0.88\linewidth}{\centering Insertar esquema de funcionamiento}}
+\end{center}
+
+\section{Validación, límites e implantación}
+\instruccion{Criterios 5 y 6: requisitos y validación medible (1,5 puntos) e implantación y recursos (1,0 punto).}
+
+\instruccion{Extensión orientativa: media o una página. No es necesario presentar como resultados medidos.}
+
+\textbf{Cómo se comprobaría:} [Indicar pruebas que se realizarían y qué se mediría: aciertos, error de medida, error de conteo, tiempo de respuesta, etc.]
+
+\textbf{Criterios de aceptación propuestos:} [Indicar al menos dos condiciones cuantificables para considerar que el sistema cumple su función. Si son objetivos aún no medidos, identificarlos como objetivos.]
+
+\textbf{Limitaciones y riesgos:} [Indicar al menos dos factores que podrían afectar al funcionamiento y cómo se reduciría su efecto.]
+
+\textbf{Implantación:} [Enumerar las fases principales y los recursos necesarios: cámara, ordenador, instalación, software e integración.]
+
+\section{Oferta económica}
+\instruccion{Criterio 7: Presupuesto (1,5 puntos).}
+
+\instruccion{Presentar una estimación coherente. No es necesario aportar presupuestos comerciales reales.}
+\begin{center}
+\begin{tabularx}{0.9\linewidth}{X r}
+\toprule
+\textbf{Concepto} & \textbf{Coste estimado (€)}\\
+\midrule
+Sensor y componentes adicionales & [Importe]\\
+Desarrollo e integración & [Importe]\\
+Instalación y puesta en marcha & [Importe]\\
+Mantenimiento/soporte (indicar periodo) & [Importe]\\
+\midrule
+\textbf{Total estimado} & \textbf{[Importe]}\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section*{Fuentes}
+[Incluir las fuentes consultadas: documentación del sensor, tecnologías, soluciones existentes o referencias técnicas. Identificar las imágenes ajenas.]
+
+
+\end{document}

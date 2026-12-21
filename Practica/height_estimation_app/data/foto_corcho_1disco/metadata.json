@@ -1,0 +1,38 @@
+{
+  "format_version": 1,
+  "kind": "shot",
+  "created_at": "2026-12-11T18:12:50+01:00",
+  "width": 640,
+  "height": 480,
+  "depth_scale_m_per_unit": 3.123522037640214e-05,
+  "depth_intrinsics": {
+    "width": 640,
+    "height": 480,
+    "ppx": 320.008544921875,
+    "ppy": 245.9860382080078,
+    "fx": 474.94744873046875,
+    "fy": 474.94732666015625,
+    "model": 2,
+    "coeffs": [
+      0.16135217249393463,
+      -0.01893427222967148,
+      0.0038906235713511705,
+      -7.477393228327855e-05,
+      0.18523134291172028
+    ]
+  },
+  "camera_options": {
+    "Accuracy": 3.0,
+    "FilterOption": 5.0,
+    "LaserPower": 16.0,
+    "MotionRangeTradeOff": 0.0,
+    "DepthConfidenceThreshold": 6.0
+  },
+  "frame_index": null,
+  "files": {
+    "rgb": "rgb.png",
+    "ir": "ir.png",
+    "xyz": "xyz.png",
+    "depth": "depth.png"
+  }
+}
