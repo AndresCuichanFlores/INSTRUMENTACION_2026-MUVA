@@ -1,0 +1,173 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{caption}
+
+\definecolor{azul}{HTML}{17365D}
+\definecolor{gris}{HTML}{555555}
+\definecolor{grisclaro}{HTML}{F2F4F7}
+\hypersetup{colorlinks=true,linkcolor=azul,urlcolor=azul}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\setlist[itemize]{nosep,leftmargin=*}
+\setlist[enumerate]{nosep,leftmargin=*}
+\newcommand{\instruccion}[1]{{\small\color{gris}\textit{#1}}}
+\newcommand{\campo}[1]{\textbf{#1}\par\vspace{1mm}\noindent\rule{\linewidth}{0.35pt}\vspace{2mm}}
+\newcommand{\evidencia}[2]{%
+\begin{center}
+\fbox{\parbox[c][#1][c]{0.94\linewidth}{\centering\color{gris}#2}}
+\end{center}}
+\newcommand{\puntos}[1]{\hfill{\small\color{azul}\textbf{(#1 puntos)}}}
+
+\begin{document}
+
+{\Large\bfseries Prácticas de Instrumentación para Visión}\\
+{\large Memoria técnica de la práctica de programación}\\
+\textcolor{azul}{\rule{\linewidth}{1.1pt}}
+
+\begin{tabularx}{\linewidth}{>{\bfseries}p{4.2cm}X}
+Estudiantes: & [Nombre y apellidos]\\
+Grupo: & [Identificador del grupo, si procede]\\
+Ejercicio asignado: & [Título exacto del ejercicio de Moodle]\\
+Sensor utilizado: & [FLIR C8 / Intel RealSense F200]\\
+\end{tabularx}
+
+\section{Objetivo y resultado solicitado}
+\instruccion{Explica brevemente qué problema plantea el ejercicio y qué resultado debe producir el programa. No copies el enunciado completo: concreta qué has implementado.}
+
+\textbf{Objetivo del ejercicio:} [Describir el problema que se aborda.]
+
+\textbf{Resultado que debe obtenerse:} [Indicar qué información, medida, clasificación, detección o salida debe generar la aplicación.]
+
+\textbf{Resumen de la solución implementada:} [Explicar en unas líneas cómo se ha abordado el problema.]
+
+\section{Datos y diseño experimental}
+\instruccion{Este apartado permite evaluar el diseño experimental y los datos utilizados. Incluye capturas propias relacionadas con el problema, describe las condiciones de captura y separa las imágenes utilizadas para desarrollar la solución de las empleadas para comprobarla.}
+
+\subsection{Datos capturados}
+\textbf{Origen de las imágenes:} [Indicar cómo se capturaron, y qué sensor se utilizó.]
+
+\textbf{Número y características:} [Número de imágenes, objetos o casos; características relevantes de las escenas.]
+
+\textbf{Condiciones del experimento:} [Distancia, posición, orientación, iluminación o temperatura ambiente, materiales, presencia de oclusiones, variaciones introducidas, etc. Indicar solo las que sean relevantes para el ejercicio.]
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\linewidth}{l X r}
+\toprule
+\textbf{Conjunto} & \textbf{Uso} & \textbf{N.º de imágenes/casos}\\
+\midrule
+Desarrollo & [Imágenes utilizadas para diseñar, ajustar o desarrollar el método] & [ ]\\
+Comprobación & [Imágenes reservadas para evaluar el funcionamiento] & [ ]\\
+\bottomrule
+\end{tabularx}
+\caption{Separación de los datos utilizados.}
+\end{table}
+
+\subsection{Ejemplos de imágenes originales}
+\instruccion{Incluye imágenes originales. Añade un identificador y una breve descripción de las condiciones de captura.}
+
+\begin{figure}[H]
+\centering
+\fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering Insertar aquí una o varias imágenes originales}}
+\caption{Ejemplos de imágenes originales.}
+\end{figure}
+
+\section{Implementación de la función solicitada}
+\instruccion{Describe el funcionamiento de la aplicación de forma que se pueda entender qué hace}
+
+\subsection{Flujo de procesamiento}
+[Describe, las etapas principales: lectura/adquisición de datos, preprocesamiento, operaciones de análisis, cálculo o decisión y presentación de resultados.]
+
+\begin{figure}[H]
+\centering
+\fbox{\parbox[c][3.2cm][c]{0.9\linewidth}{\centering Insertar un diagrama propio del flujo de procesamiento}}
+\caption{Flujo general de la aplicación.}
+\end{figure}
+
+\subsection{Operaciones implementadas}
+\begin{enumerate}
+\item \textbf{[Operación 1]:} [Qué hace y qué resultado intermedio produce.]
+\item \textbf{[Operación 2]:} [Qué hace y qué resultado intermedio produce.]
+\item \textbf{[Operación 3]:} [Qué hace y qué resultado intermedio produce.]
+\end{enumerate}
+
+\subsection{Resultado generado}
+\textbf{Métricas:} [Explica exactamente qué entrega la aplicación: clasificación, recuento, medida, localización, mapa, máscara, gráfica, valor térmico, etc. Indica unidades, etiquetas o formato cuando corresponda.]
+
+\textbf{Casos en los que funciona:} [Describe los casos o condiciones en los que has comprobado que la función se realiza correctamente.]
+
+\textbf{Casos no resueltos o comportamiento alternativo:} [Indica si hay casos en los que no se obtiene el resultado esperado.]
+
+
+\section{Evidencias de entrada y salida}
+\instruccion{Ejemplos, muestra la imagen original y el resultado producido por tu aplicación sobre esa misma imagen. Las salidas pueden ser anotaciones, máscaras, valores, gráficas, mapas de profundidad o resultados equivalentes. Las capturas del código no sustituyen estas evidencias.}
+
+\begin{figure}[H]
+\centering
+\fbox{\parbox[c][4.2cm][c]{0.9\linewidth}{\centering Insertar evidencia: imagen original y resultado correspondiente}}
+\caption{Evidencia 1. Imagen original [ID] y salida de la aplicación.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\fbox{\parbox[c][4.2cm][c]{0.9\linewidth}{\centering Insertar una segunda evidencia: imagen original y resultado correspondiente}}
+\caption{Evidencia 2. Imagen original [ID] y salida de la aplicación.}
+\end{figure}
+
+% \instruccion{Comprueba que los identificadores permiten relacionar inequívocamente cada resultado con su imagen original. Añade más ejemplos si son necesarios para mostrar los distintos comportamientos del método.}
+
+% % \section{Errores y limitaciones}
+% % \instruccion{(1,0 puntos) Identifica al menos dos fallos o limitaciones observados. Cada uno debe estar apoyado por un ejemplo, una imagen o un resultado. Explica causas plausibles o las condiciones en las que el método deja de funcionar.}
+
+% % \begin{enumerate}
+% % \item \textbf{Fallo o limitación 1:} [Qué ocurre y en qué caso se observa.]\\
+% % \textbf{Evidencia:} [ID de imagen, tabla o figura.]\\
+% % \textbf{Posible causa:} [Explicación.]
+
+% % \item \textbf{Fallo o limitación 2:} [Qué ocurre y en qué caso se observa.]\\
+% % \textbf{Evidencia:} [ID de imagen, tabla o figura.]\\
+% % \textbf{Posible causa:} [Explicación.]
+% % \end{enumerate}
+
+% \textbf{Otras condiciones que afectan al funcionamiento:} [Si procede, indica condiciones adicionales y posibles mejoras.]
+
+\section{Organización del código y ejecución}
+\instruccion{Este apartado debe permitir localizar la ejecución principal y reproducir la aplicación sin modificar el código. El código fuente y los ficheros necesarios se entregan en el ZIP, no es necesario pegar el código en esta memoria.}
+
+\subsection{Estructura de la entrega}
+\begin{verbatim}
+            entrega/
+            |-- codigo/
+            |   |-- [archivo_principal]
+            |   |-- [otros_modulos]
+            |-- datos/
+            |   |-- desarrollo/
+            |   |-- comprobacion/
+            |-- memoria.pdf
+\end{verbatim}
+
+\textbf{Archivo y función de entrada:} [Indica el fichero desde el que se inicia la aplicación y, si procede, la función principal.]
+
+\textbf{Organización:} [Explica brevemente cómo se distribuye el código en funciones o módulos.]
+
+\textbf{Dependencias y entorno:} [Sistema operativo, versión de Python u otro entorno, bibliotecas y versiones.]
+
+\subsection{Instrucciones de ejecución}
+\instruccion{Indica los comandos exactos necesarios para preparar el entorno y ejecutar la aplicación. Deben corresponder con los ficheros incluidos en el ZIP.}
+
+
+\end{document}
